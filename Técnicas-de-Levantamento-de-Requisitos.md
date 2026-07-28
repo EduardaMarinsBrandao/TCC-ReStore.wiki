@@ -1,106 +1,171 @@
-O levantamento de requisitos do **RE-STORE** foi realizado por meio de entrevistas e questionários aplicados ao público-alvo. Essas técnicas permitiram compreender as necessidades dos usuários, identificar dificuldades encontradas em plataformas semelhantes e definir funcionalidades que agregassem valor ao sistema.
+3. Técnicas de Levantamento de Requisitos
 
----
+O levantamento de requisitos do RE-STORE foi realizado por meio de uma metodologia de pesquisa mista, combinando abordagens quantitativas e qualitativas. A coleta de dados foi realizada por meio de um questionário estruturado na plataforma Google Forms, composto por perguntas objetivas e discursivas, permitindo identificar o perfil dos usuários, seus hábitos de consumo, dificuldades encontradas em marketplaces e funcionalidades desejadas para uma plataforma sustentável.
 
-## Entrevista
+Ao todo, 134 participantes responderam ao questionário, fornecendo informações que serviram como base para a definição das funcionalidades e decisões de desenvolvimento do projeto. Além da pesquisa quantitativa, as questões abertas permitiram compreender as percepções e necessidades dos usuários, contribuindo para uma análise mais completa do público-alvo.
 
-Como primeira etapa, foi elaborado um roteiro de entrevista contendo perguntas abertas para compreender a experiência dos usuários com plataformas de compra e venda de produtos usados.
+Entrevista
 
-### Perguntas realizadas
+Como complemento ao levantamento de requisitos, foram analisadas as respostas discursivas presentes no questionário, permitindo compreender com maior profundidade as expectativas e dificuldades enfrentadas pelos usuários durante a utilização de marketplaces.
 
-- Você já comprou ou vendeu produtos usados pela internet?
-- Quais dificuldades encontrou durante esse processo?
-- O que considera essencial em um marketplace?
-- Você confia em anúncios de produtos usados?
-- Quais funcionalidades fariam você utilizar uma nova plataforma?
+Perguntas realizadas
+O que você considera essencial em um aplicativo de marketplace?
+Quais funcionalidades você gostaria que um novo app de marketplace tivesse?
+Qual é a maior dificuldade que você encontra ao comprar algo usado online?
+Principais respostas
 
-### Participantes
+As respostas apresentaram grande convergência entre os participantes. Os aspectos mais citados foram:
 
-Foram entrevistadas cinco pessoas pertencentes ao público-alvo do projeto.
+Segurança durante as negociações;
+Comunicação entre comprador e vendedor;
+Organização e simplicidade da plataforma;
+Descrições detalhadas dos produtos;
+Fotos reais e de boa qualidade;
+Filtros avançados de pesquisa;
+Sistema de localização dos anúncios;
+Maior facilidade em processos de reembolso.
 
-### Principais respostas
+Embora as respostas fossem diferentes entre si, observou-se que praticamente todas estavam relacionadas ao aumento da confiança e da transparência nas negociações realizadas pela plataforma.
 
-As respostas obtidas mostraram que a maioria dos entrevistados já utilizou marketplaces para comprar ou vender produtos usados. Entre as principais dificuldades relatadas estão a falta de confiança nos vendedores, poucas informações sobre os produtos e a ausência de mecanismos de segurança durante a negociação.
+Conclusões
 
-Os entrevistados também destacaram que uma plataforma ideal deve possuir:
+A análise das respostas demonstrou que os usuários valorizam principalmente:
 
-- Sistema de avaliações;
-- Chat entre comprador e vendedor;
-- Fotos detalhadas dos produtos;
-- Filtros de pesquisa;
-- Segurança nas negociações.
+Segurança nas compras e vendas;
+Transparência nas informações dos anúncios;
+Facilidade de navegação;
+Comunicação direta entre comprador e vendedor;
+Sistema de avaliações;
+Busca rápida e eficiente.
 
-### Conclusões
+Esses resultados influenciaram diretamente diversas funcionalidades implementadas no RE-STORE, como o chat entre usuários, sistema de avaliações, geolocalização dos anúncios e cadastro detalhado dos produtos.
 
-A entrevista demonstrou que a confiança é um dos principais fatores para que um usuário utilize um marketplace. Essas informações serviram como base para a definição de funcionalidades presentes no RE-STORE, como sistema de avaliações, comunicação entre usuários e filtros avançados.
+Questionário
 
----
+Além das perguntas discursivas, foi aplicado um questionário estruturado por meio do Google Forms, contendo questões objetivas relacionadas ao perfil dos participantes e aos seus hábitos de utilização de marketplaces.
 
-## Questionário
+Participantes
 
-Além das entrevistas, foi elaborado um questionário utilizando o Google Forms para coletar informações de um número maior de participantes.
+O questionário foi respondido por 134 pessoas, selecionadas por conveniência, garantindo uma amostra representativa do público-alvo do projeto.
 
-### Participantes
+Temas abordados
 
-O questionário foi respondido por **134 pessoas**, permitindo uma análise mais ampla sobre o perfil dos futuros usuários da plataforma.
+As perguntas contemplaram os seguintes temas:
 
-### Temas abordados
+Faixa etária;
+Escolaridade;
+Experiência com tecnologia;
+Utilização de marketplaces;
+Frequência de compra e venda de produtos usados;
+Preferência por compras locais ou em outras regiões;
+Dispositivo utilizado para acessar plataformas digitais;
+Funcionalidades desejadas;
+Dificuldades encontradas durante as negociações.
+Análise dos Resultados
 
-- Faixa etária;
-- Escolaridade;
-- Experiência com tecnologia;
-- Utilização de marketplaces;
-- Frequência de compra e venda;
-- Dificuldades encontradas;
-- Funcionalidades desejadas.
+A análise dos dados permitiu compreender melhor o perfil dos futuros usuários da plataforma e identificar oportunidades de melhoria em relação aos marketplaces já existentes.
 
----
+Observou-se que mais de 70% dos participantes possuem entre 25 e 59 anos, representando o principal público da aplicação. Também foi identificado que mais de 60% possuem ensino médio completo, indicando um público capaz de utilizar sistemas mais completos sem comprometer a usabilidade.
 
-## Análise dos Resultados
+Os resultados também demonstraram equilíbrio entre usuários com experiência em tecnologia (49,3%) e aqueles sem experiência (50,7%), reforçando a necessidade de desenvolver uma interface intuitiva e de fácil utilização.
 
-Os dados coletados mostraram que existe um público interessado em plataformas de compra e venda de produtos usados. Também foi possível identificar quais características são consideradas mais importantes pelos usuários.
+Outro dado importante mostrou que 66,4% dos participantes já utilizam marketplaces para compra e venda de produtos usados, enquanto 33,6% ainda não utilizam esse tipo de plataforma, evidenciando a importância de transmitir maior segurança e credibilidade aos novos usuários.
 
-### Principais resultados
+Em relação ao acesso à plataforma, verificou-se que a maioria utiliza smartphones, justificando a adoção da estratégia Mobile First durante o desenvolvimento do sistema.
 
-- 66,4% dos participantes já utilizam marketplaces.
-- O celular é o principal dispositivo utilizado para acessar essas plataformas.
-- Os usuários valorizam filtros eficientes e geolocalização.
-- A segurança durante as negociações é uma das maiores preocupações.
-- A maioria realiza compras ou vendas de produtos usados ocasionalmente.
+A pesquisa também revelou equilíbrio entre usuários que preferem comprar produtos da mesma cidade e aqueles que não possuem preferência de localização. Esse resultado motivou a implementação de um sistema de geolocalização, permitindo ao usuário escolher visualizar produtos próximos ou ampliar sua busca para outras regiões.
 
-Esses resultados contribuíram diretamente para a definição dos requisitos funcionais e não funcionais do RE-STORE.
+Outro dado relevante mostrou que 44,8% dos participantes compram ou vendem produtos usados apenas uma vez por ano, indicando que a falta de confiança ainda representa uma barreira para esse tipo de negociação.
 
----
+Quando questionados sobre as maiores dificuldades encontradas em marketplaces, os participantes apontaram principalmente:
 
-## Gráficos
+Falta de confiança nas descrições dos produtos;
+Utilização de fotos falsas;
+Produtos em más condições de conservação;
+Medo de golpes;
+Insegurança durante os pagamentos.
 
-Os gráficos utilizados no TCC apresentam visualmente os resultados obtidos durante a pesquisa e auxiliam na interpretação das informações coletadas.
+Esses resultados demonstram que a confiança entre comprador e vendedor foi o principal fator considerado durante o desenvolvimento do RE-STORE.
 
-Foram elaborados gráficos referentes aos seguintes temas:
+Gráficos
 
-- Faixa etária;
-- Escolaridade;
-- Uso de marketplaces;
-- Frequência de compra e venda;
-- Principais dificuldades encontradas;
-- Funcionalidades desejadas.
+Os gráficos elaborados a partir do questionário permitiram representar visualmente os dados obtidos durante a pesquisa, facilitando a interpretação dos resultados e apoiando a tomada de decisões durante o desenvolvimento da plataforma.
 
-Esses dados permitiram compreender melhor o perfil do público-alvo e direcionaram as decisões tomadas durante o desenvolvimento da plataforma.
+Foram produzidos gráficos referentes aos seguintes temas:
 
----
+Faixa etária dos participantes;
+Escolaridade;
+Experiência com tecnologia;
+Utilização de marketplaces;
+Dispositivo utilizado para acesso;
+Preferência por localização dos vendedores;
+Frequência de compra e venda de produtos usados;
+Principais dificuldades encontradas;
+Funcionalidades desejadas.
 
-## Leis, Normas e Boas Práticas
+A análise desses gráficos contribuiu para identificar o perfil predominante dos usuários e direcionar o desenvolvimento das funcionalidades do RE-STORE.
 
-Durante o desenvolvimento do RE-STORE foram consideradas legislações e boas práticas relacionadas ao comércio eletrônico e à proteção de dados.
+Leis, Normas e Boas Práticas
 
-As principais referências utilizadas foram:
+Por se tratar de um marketplace digital, o RE-STORE foi desenvolvido considerando a legislação brasileira aplicável ao comércio eletrônico, à proteção de dados e às relações de consumo, garantindo maior segurança jurídica para usuários e administradores da plataforma.
 
-- Lei Geral de Proteção de Dados (LGPD);
-- Código de Defesa do Consumidor (CDC);
-- Marco Civil da Internet;
-- Lei nº 14.260/2021 (Lei de Incentivo à Reciclagem);
-- Boas práticas de UX/UI;
-- OWASP Top 10;
-- Git Flow.
+Código de Defesa do Consumidor (Lei nº 8.078/1990)
 
-A adoção dessas normas contribui para uma plataforma mais segura, transparente e alinhada às boas práticas de desenvolvimento de software.
+O Código de Defesa do Consumidor estabelece direitos e deveres nas relações de consumo e influencia diretamente o funcionamento do RE-STORE. Foram considerados principalmente:
+
+Direito à informação clara e adequada sobre produtos e serviços (art. 6º, III);
+Proteção contra práticas abusivas (art. 6º, IV);
+Responsabilidade objetiva do fornecedor (arts. 12 e 14);
+Responsabilidade solidária entre fornecedores (art. 7º, parágrafo único);
+Direito de arrependimento em até sete dias para compras realizadas pela internet (art. 49).
+Marco Civil da Internet (Lei nº 12.965/2014)
+
+O Marco Civil da Internet regulamenta os direitos e deveres no ambiente digital. Durante o desenvolvimento foram observados aspectos como:
+
+Garantia da privacidade e proteção dos dados dos usuários;
+Inviolabilidade da intimidade e da vida privada;
+Responsabilidade da plataforma sobre conteúdos de terceiros apenas nos casos previstos em lei;
+Guarda de registros de acesso conforme exigência legal.
+Lei Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018)
+
+Como a plataforma realiza o tratamento de dados pessoais, foram adotados princípios previstos na LGPD, entre eles:
+
+Tratamento adequado dos dados pessoais;
+Direitos dos titulares das informações;
+Medidas de segurança para proteção dos dados;
+Política de Privacidade e Termos de Uso claros e acessíveis;
+Responsabilização em caso de incidentes envolvendo dados pessoais.
+Código Civil (Lei nº 10.406/2002)
+
+As relações estabelecidas entre usuários e plataforma também seguem os princípios do Código Civil, especialmente:
+
+Liberdade contratual;
+Função social do contrato;
+Boa-fé objetiva;
+Validade dos contratos eletrônicos;
+Responsabilidade civil por atos ilícitos.
+
+Esses princípios fundamentam o contrato de prestação de serviços de intermediação digital utilizado pela plataforma.
+
+Decreto nº 7.962/2013 (Comércio Eletrônico)
+
+O Decreto do Comércio Eletrônico complementa o Código de Defesa do Consumidor e estabelece regras específicas para vendas realizadas pela internet.
+
+Foram considerados principalmente:
+
+Disponibilização de informações claras sobre produtos e vendedores;
+Atendimento facilitado ao consumidor;
+Garantia do direito de arrependimento nas compras realizadas online.
+Análise de Riscos e Boas Práticas
+
+Além das exigências legais, foram identificados alguns riscos relacionados ao funcionamento da plataforma, como fraudes entre usuários, problemas na entrega de produtos e vazamento de dados pessoais.
+
+Para minimizar esses riscos, o RE-STORE prevê a adoção das seguintes medidas:
+
+Sistema de avaliações entre usuários;
+Intermediação segura dos pagamentos;
+Proteção dos dados pessoais conforme a LGPD;
+Monitoramento de anúncios;
+Políticas de Privacidade e Termos de Uso transparentes.
+
+Essas medidas, aliadas às legislações estudadas, contribuem para o desenvolvimento de uma plataforma mais segura, confiável e alinhada às boas práticas do comércio eletrônico brasileiro.
