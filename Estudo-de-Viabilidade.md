@@ -1,20 +1,64 @@
-<html>
-<body>
-<!--StartFragment--><h3 class="XYd-Qa_Headline PDq2pG_selectionAnchorContainer" data-w-component="title" data-w-weight="semibold" data-w-size="lg">Viabilidade Operacional<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></h3><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">O desenvolvimento do <span class="zlAe0W_TextBase zlAe0W_Text rFU14q_Emphasis" data-w-component="bold" data-w-default-strong="" data-w-inline="" data-w-wrap="normal">RE-STORE</span> é considerado operacionalmente viável, pois a equipe é formada por alunos do curso Técnico em Desenvolvimento de Sistemas e possui conhecimentos em desenvolvimento web, banco de dados, modelagem de sistemas, testes e documentação. Durante o projeto, os integrantes aplicaram os conhecimentos adquiridos ao longo do curso e trabalharam de forma colaborativa.</p><h3 class="XYd-Qa_Headline" data-w-component="title" data-w-weight="semibold" data-w-size="md">Conhecimentos necessários</h3><ul class="Ck6QPa_List" data-w-component="list" data-w-variant="native-unordered"><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Programação Web (PHP, HTML, CSS e JavaScript)</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Banco de Dados MySQL</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Modelagem de Banco de Dados</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Engenharia de Software</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">UX/UI Design</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Git e GitHub</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Segurança da Informação</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Hospedagem de aplicações</p></div></li></ul><h3 class="XYd-Qa_Headline" data-w-component="title" data-w-weight="semibold" data-w-size="md">Cursos e treinamentos recomendados</h3><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Embora a equipe possua conhecimento suficiente para o desenvolvimento do sistema, alguns treinamentos podem contribuir para futuras melhorias:</p><ul class="Ck6QPa_List" data-w-component="list" data-w-variant="native-unordered"><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Git e GitHub Avançado</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">LGPD aplicada ao desenvolvimento de sistemas</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Desenvolvimento Seguro para aplicações Web</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">UX/UI Design</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Inteligência Artificial aplicada ao reconhecimento de imagens</p></div></li></ul><h3 class="XYd-Qa_Headline" data-w-component="title" data-w-weight="semibold" data-w-size="md">Divisão das atividades</h3><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">As atividades foram distribuídas conforme as competências dos integrantes:</p><ul class="Ck6QPa_List" data-w-component="list" data-w-variant="native-unordered"><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Levantamento de requisitos</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Modelagem do sistema</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Desenvolvimento Front-end</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Desenvolvimento Back-end</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Banco de Dados</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Testes e validações</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Documentação</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Controle de versão utilizando GitHub</p></div></li></ul><h3 class="XYd-Qa_Headline" data-w-component="title" data-w-weight="semibold" data-w-size="md">Conclusão</h3><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">A equipe possui capacidade técnica para concluir o projeto, uma vez que domina as tecnologias utilizadas e trabalha de forma colaborativa durante todas as etapas do desenvolvimento.</p><div class="duPRdW_Divider" data-w-component="divider"></div><h3 class="XYd-Qa_Headline" data-w-component="title" data-w-weight="semibold" data-w-size="xl">Viabilidade Técnica</h3><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">A infraestrutura do RE-STORE foi definida buscando baixo custo, facilidade de manutenção e compatibilidade com aplicações web. Como a plataforma foi desenvolvida para ambiente web, optou-se por tecnologias amplamente utilizadas e com grande suporte da comunidade.</p><h3 class="XYd-Qa_Headline" data-w-component="title" data-w-weight="semibold" data-w-size="lg">Tecnologias utilizadas</h3><div class="oVf2pG_TableContainer" data-w-column-sizing="auto" data-w-component="table-scroll">
-Tecnologia | Utilização
--- | --
-PHP | Desenvolvimento do Back-end
-HTML5 | Estrutura das páginas
-CSS3 | Estilização e responsividade
-JavaScript | Interatividade da aplicação
-MySQL | Banco de Dados
-HeidiSQL | Gerenciamento do banco
-XAMPP | Ambiente local de desenvolvimento
-Visual Studio Code | Editor de código
-Git | Controle de versões
-GitHub | Hospedagem do repositório
-Hostinger / HostGator | Hospedagem da aplicação
+Viabilidade Operacional
 
-</div><h3 class="XYd-Qa_Headline" data-w-component="title" data-w-weight="semibold" data-w-size="lg">Resumo dos custos</h3><h3 class="XYd-Qa_Headline" data-w-component="title" data-w-weight="semibold" data-w-size="md">Desenvolvimento</h3><ul class="Ck6QPa_List" data-w-component="list" data-w-variant="native-unordered"><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">✔️ Sem custos com licenças de software</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">✔️ Utilização de ferramentas gratuitas</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">✔️ Desenvolvimento realizado pela própria equipe</p></div></li></ul><h3 class="XYd-Qa_Headline" data-w-component="title" data-w-weight="semibold" data-w-size="md">Implantação</h3><ul class="Ck6QPa_List" data-w-component="list" data-w-variant="native-unordered"><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Domínio da aplicação</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Serviço de hospedagem</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Marketing para divulgação</p></div></li><li class="v9V1QG_Item" data-w-component="list-item"><div class="ac5DTa_Box v9V1QG_Content" data-w-direction="col" data-w-auto-spacing="" data-w-list-content=""><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">APIs adicionais, caso sejam implementadas funcionalidades com Inteligência Artificial</p></div></li></ul><h3 class="XYd-Qa_Headline" data-w-component="title" data-w-weight="semibold" data-w-size="lg">Conclusão</h3><p class="zlAe0W_TextBase zlAe0W_Text" data-w-component="text" data-w-wrap="normal">Mesmo considerando uma implantação comercial, o investimento inicial permanece relativamente baixo devido ao uso predominante de tecnologias open source. Isso torna o RE-STORE um projeto financeiramente viável, com potencial para expansão sem exigir altos custos de infraestrutura.</p><!--EndFragment-->
-</body>
-</html>
+O desenvolvimento do RE-STORE é considerado operacionalmente viável, pois a equipe é composta por estudantes do curso Técnico em Desenvolvimento de Sistemas, que possuem conhecimentos em programação web, banco de dados, modelagem de sistemas e documentação. Ao longo do desenvolvimento do projeto, os integrantes aplicaram os conhecimentos adquiridos durante o curso e dividiram as atividades de acordo com suas habilidades, garantindo maior organização e produtividade.
+
+Para o desenvolvimento do sistema, a equipe precisou possuir conhecimentos em:
+
+Programação Web (PHP, HTML, CSS e JavaScript);
+Banco de Dados MySQL;
+Modelagem de Banco de Dados;
+Engenharia de Software;
+UX/UI Design;
+Git e GitHub;
+Segurança da Informação;
+Hospedagem de aplicações.
+
+Embora esses conhecimentos tenham sido suficientes para a construção do sistema, alguns cursos e treinamentos podem contribuir para futuras melhorias do projeto, como:
+
+Git e GitHub Avançado;
+LGPD aplicada ao desenvolvimento de sistemas;
+Desenvolvimento Seguro para aplicações Web;
+UX/UI Design;
+Inteligência Artificial aplicada ao reconhecimento de imagens.
+
+A divisão das atividades foi realizada conforme a área de atuação de cada integrante, contemplando:
+
+Levantamento de requisitos;
+Modelagem do sistema;
+Desenvolvimento Front-end;
+Desenvolvimento Back-end;
+Banco de Dados;
+Testes;
+Documentação;
+Controle de versão utilizando GitHub.
+
+Dessa forma, conclui-se que a equipe possui capacidade técnica para concluir o projeto, uma vez que domina as tecnologias utilizadas e trabalha de forma colaborativa durante todas as etapas do desenvolvimento.
+
+Viabilidade Técnica
+
+A infraestrutura do projeto foi definida buscando baixo custo, facilidade de manutenção e compatibilidade com aplicações web. Como o RE-STORE foi desenvolvido para ambiente web, optou-se por tecnologias amplamente utilizadas e com grande suporte da comunidade.
+
+As principais tecnologias utilizadas foram:
+
+PHP – desenvolvimento do Back-end;
+HTML5 – estrutura das páginas;
+CSS3 – estilização da interface;
+JavaScript – interatividade da aplicação;
+MySQL – banco de dados;
+HeidiSQL – gerenciamento do banco de dados;
+XAMPP – ambiente local de desenvolvimento;
+Visual Studio Code – editor de código;
+Git – controle de versões;
+GitHub – hospedagem do repositório;
+Hostinger/HostGator – hospedagem da aplicação.
+
+Além das tecnologias de software, também foram necessários:
+
+Computadores para desenvolvimento;
+Acesso à internet;
+Navegadores para testes;
+Servidor Web compatível com PHP;
+Certificado SSL;
+Domínio para publicação da aplicação.
+
+Essas tecnologias foram escolhidas por serem gratuitas durante o desenvolvimento acadêmico, possuírem ampla documentação e oferecerem boa integração entre si, permitindo a construção de um sistema seguro, organizado e de fácil manutenção.
