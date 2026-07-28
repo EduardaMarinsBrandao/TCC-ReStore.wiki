@@ -178,13 +178,17 @@ Apresentação final | Conforme calendário escolar
 <p data-start="4446" data-end="4586">Durante o desenvolvimento foram utilizadas apenas ferramentas gratuitas, como PHP, MySQL, XAMPP, Git, GitHub, HeidiSQL e Visual Studio Code.</p>
 <p data-start="4588" data-end="4669">Caso o sistema fosse disponibilizado comercialmente, os principais custos seriam:</p>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Item | Valor aproximado
--- | --
+
 Domínio (.com.br) | R$ 40,00/ano
+
 Hospedagem | R$ 25,00/mês
+
 Certificado SSL | Incluso
+
 API de IA (opcional) | R$ 100,00 a R$ 500,00/mês
+
 Marketing Digital | R$ 500,00/mês
+
 Backup em nuvem | R$ 50,00/mês
 
 </div></div>
