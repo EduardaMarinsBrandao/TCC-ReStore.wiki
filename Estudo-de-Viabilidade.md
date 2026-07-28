@@ -9,7 +9,7 @@
 Programação Web (PHP, HTML, CSS e JavaScript);
 </li>
 <li data-section-id="103fzis" data-start="958" data-end="981">
-Banco de Dados MySQL;
+Banco de Dados MySQL, SQLLite;
 </li>
 <li data-section-id="v61fji" data-start="982" data-end="1012">
 Modelagem de Banco de Dados;
