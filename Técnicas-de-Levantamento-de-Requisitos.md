@@ -51,16 +51,24 @@ Mais de **70%** dos participantes possuem entre **25 e 59 anos**, representando 
 <img width="744" height="343" alt="image" src="https://github.com/user-attachments/assets/658e7891-7311-4fe4-a33b-56d34419857d" />
 
 
+
+
 Em relação ao conhecimento tecnológico, observou-se equilíbrio entre usuários com experiência (**49,3%**) e sem experiência (**50,7%**), indicando a necessidade de desenvolver uma interface intuitiva e acessível.
 <img width="814" height="342" alt="image" src="https://github.com/user-attachments/assets/2b329559-99c5-459e-9db3-ad3293b3a7b0" />
+
+
 
 
 Outro resultado importante mostrou que **66,4%** dos participantes já utilizam marketplaces para compra e venda de produtos usados, enquanto **33,6%** ainda não utilizam esse tipo de plataforma.
 <img width="839" height="352" alt="image" src="https://github.com/user-attachments/assets/5523fb6c-c98c-49cb-b411-fdaa10f91999" />
 
 
+
+
 Também foi identificado que a maior parte dos usuários acessa marketplaces utilizando smartphones, justificando o desenvolvimento da plataforma com foco na abordagem **Mobile First**.
 <img width="795" height="334" alt="image" src="https://github.com/user-attachments/assets/eab0fa58-185e-443d-a318-511451c69861" />
+
+
 
 
 Os participantes também apontaram como principais dificuldades:
