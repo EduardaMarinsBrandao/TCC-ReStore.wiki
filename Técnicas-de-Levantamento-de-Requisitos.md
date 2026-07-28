@@ -1,5 +1,3 @@
-# Técnicas de Levantamento de Requisitos
-
 O levantamento de requisitos do **RE-STORE** foi realizado por meio de uma metodologia de pesquisa mista, combinando abordagens quantitativas e qualitativas. A coleta de dados foi realizada utilizando um questionário estruturado no Google Forms, composto por perguntas objetivas e discursivas, permitindo compreender o perfil dos usuários, seus hábitos de compra e venda de produtos usados, além das principais dificuldades encontradas em marketplaces existentes.
 
 Ao todo, **134 participantes** responderam voluntariamente ao questionário. As respostas obtidas serviram como base para a definição das funcionalidades da plataforma e para as decisões tomadas durante seu desenvolvimento.
