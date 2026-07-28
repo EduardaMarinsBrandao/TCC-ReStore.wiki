@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><h1 data-section-id="11uhs1f" data-start="297" data-end="323" class="PDq2pG_selectionAnchorContainer">2. Estudo de Viabilidade<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></h1>
 <h2 data-section-id="dlyqta" data-start="325" data-end="351" class="">Viabilidade Operacional</h2>
 <p data-start="353" data-end="827">O desenvolvimento do <strong data-start="374" data-end="386">RE-STORE</strong> é considerado operacionalmente viável, pois a equipe é composta por estudantes do curso Técnico em Desenvolvimento de Sistemas, que possuem conhecimentos em programação web, banco de dados, modelagem de sistemas e documentação. Ao longo do desenvolvimento do projeto, os integrantes aplicaram os conhecimentos adquiridos durante o curso e dividiram as atividades de acordo com suas habilidades, garantindo maior organização e produtividade.</p>
 <p data-start="829" data-end="907">Para o desenvolvimento do sistema, a equipe precisou possuir conhecimentos em:</p>
