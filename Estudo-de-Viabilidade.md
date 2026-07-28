@@ -1,163 +1,443 @@
-<html>
-<body>
-<!--StartFragment--><h1 data-section-id="11uhs1f" data-start="297" data-end="323" class="PDq2pG_selectionAnchorContainer">Estudo de Viabilidade<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></h1>
-<h2 data-section-id="dlyqta" data-start="325" data-end="351" class="">Viabilidade Operacional</h2>
-<p data-start="353" data-end="827">O desenvolvimento do <strong data-start="374" data-end="386">RE-STORE</strong> é considerado operacionalmente viável, pois a equipe é composta por estudantes do curso Técnico em Desenvolvimento de Sistemas, que possuem conhecimentos em programação web, banco de dados, modelagem de sistemas e documentação. Ao longo do desenvolvimento do projeto, os integrantes aplicaram os conhecimentos adquiridos durante o curso e dividiram as atividades de acordo com suas habilidades, garantindo maior organização e produtividade.</p>
-<p data-start="829" data-end="907" class="">Para o desenvolvimento do sistema, a equipe precisou possuir conhecimentos em:</p>
-<ul data-start="909" data-end="1125">
-<li data-section-id="6mtbq4" data-start="909" data-end="957">
-Programação Web (PHP, HTML, CSS e JavaScript);
-</li>
-<li data-section-id="103fzis" data-start="958" data-end="981">
-Banco de Dados MySQL, SQLLite;
-</li>
-<li data-section-id="v61fji" data-start="982" data-end="1012">
-Modelagem de Banco de Dados;
-</li>
-<li data-section-id="1qluu5l" data-start="1013" data-end="1038">
-Engenharia de Software;
-</li>
-<li data-section-id="177bm8v" data-start="1039" data-end="1054">
-UX/UI Design;
-</li>
-<li data-section-id="1fketbd" data-start="1055" data-end="1070">
-Git e GitHub;
-</li>
-<li data-section-id="1a0jqtu" data-start="1071" data-end="1097">
-Segurança da Informação;
-</li>
-<li data-section-id="wpsl5q" data-start="1098" data-end="1125">
-Hospedagem de aplicações.
-</li>
-</ul>
-<p data-start="1127" data-end="1294">Embora esses conhecimentos tenham sido suficientes para a construção do sistema, alguns cursos e treinamentos podem contribuir para futuras melhorias do projeto, como:</p>
-<ul data-start="1296" data-end="1495">
-<li data-section-id="1c4fddo" data-start="1296" data-end="1320">
-Git e GitHub Avançado;
-</li>
-<li data-section-id="1veryt5" data-start="1321" data-end="1368">
-LGPD aplicada ao desenvolvimento de sistemas;
-</li>
-<li data-section-id="1axiwdg" data-start="1369" data-end="1414">
-Desenvolvimento Seguro para aplicações Web;
-</li>
-<li data-section-id="177bm8v" data-start="1415" data-end="1430">
-UX/UI Design;
-</li>
-<li data-section-id="1nnlm2a" data-start="1431" data-end="1495">
-Inteligência Artificial aplicada ao reconhecimento de imagens.
-</li>
-</ul>
-<p data-start="1497" data-end="1596">A divisão das atividades foi realizada conforme a área de atuação de cada integrante, contemplando:</p>
-<ul data-start="1598" data-end="1792">
-<li data-section-id="ahxggy" data-start="1598" data-end="1627">
-Levantamento de requisitos;
-</li>
-<li data-section-id="19tz8nh" data-start="1628" data-end="1651">
-Modelagem do sistema;
-</li>
-<li data-section-id="1jcmiwu" data-start="1652" data-end="1680">
-Desenvolvimento Front-end;
-</li>
-<li data-section-id="sfuc" data-start="1681" data-end="1708">
-Desenvolvimento Back-end;
-</li>
-<li data-section-id="1fkp58u" data-start="1709" data-end="1726">
-Banco de Dados;
-</li>
-<li data-section-id="19qv2ib" data-start="1727" data-end="1736">
-Testes;
-</li>
-<li data-section-id="1awid3q" data-start="1737" data-end="1752">
-Documentação;
-</li>
-<li data-section-id="9ik47h" data-start="1753" data-end="1792">
-Controle de versão utilizando GitHub.
-</li>
-</ul>
-<p data-start="1794" data-end="2003" class="">Dessa forma, conclui-se que a equipe possui capacidade técnica para concluir o projeto, uma vez que domina as tecnologias utilizadas e trabalha de forma colaborativa durante todas as etapas do desenvolvimento.</p>
-<hr data-start="2005" data-end="2008">
-<h2 data-section-id="1tn9say" data-start="2010" data-end="2032">Viabilidade Técnica</h2>
-<p data-start="2034" data-end="2294">A infraestrutura do projeto foi definida buscando baixo custo, facilidade de manutenção e compatibilidade com aplicações web. Como o RE-STORE foi desenvolvido para ambiente web, optou-se por tecnologias amplamente utilizadas e com grande suporte da comunidade.</p>
-<p data-start="2296" data-end="2339">As principais tecnologias utilizadas foram:</p>
-<ul data-start="2341" data-end="2807">
-<li data-section-id="k0m610" data-start="2341" data-end="2381">
-<strong data-start="2343" data-end="2350">PHP</strong> – desenvolvimento do Back-end;
-</li>
-<li data-section-id="mpcsju" data-start="2382" data-end="2418">
-<strong data-start="2384" data-end="2393">HTML5</strong> – estrutura das páginas;
-</li>
-<li data-section-id="1f4m53i" data-start="2419" data-end="2457">
-<strong data-start="2421" data-end="2429">CSS3</strong> – estilização da interface;
-</li>
-<li data-section-id="1aqcgeg" data-start="2458" data-end="2505">
-<strong data-start="2460" data-end="2474">JavaScript</strong> – interatividade da aplicação;
-</li>
-<li data-section-id="1g0lfxj" data-start="2506" data-end="2535">
-<strong data-start="2508" data-end="2517">MySQL</strong> – banco de dados;
-</li>
-<li data-section-id="acsee4" data-start="2536" data-end="2585">
-<strong data-start="2538" data-end="2550">HeidiSQL</strong> – gerenciamento do banco de dados;
-</li>
-<li data-section-id="1pvza17" data-start="2586" data-end="2634">
-<strong data-start="2588" data-end="2597">XAMPP</strong> – ambiente local de desenvolvimento;
-</li>
-<li data-section-id="jh780s" data-start="2635" data-end="2679">
-<strong data-start="2637" data-end="2659">Visual Studio Code</strong> – editor de código;
-</li>
-<li data-section-id="1wbk90o" data-start="2680" data-end="2712">
-<strong data-start="2682" data-end="2689">Git</strong> – controle de versões;
-</li>
-<li data-section-id="wg5yx0" data-start="2713" data-end="2754">
-<strong data-start="2715" data-end="2725">GitHub</strong> – hospedagem do repositório;
-</li>
-<li data-section-id="19epw5t" data-start="2755" data-end="2807">
-<strong data-start="2757" data-end="2780">Hostinger/HostGator</strong> – hospedagem da aplicação.
-</li>
-</ul>
-<p data-start="2809" data-end="2868">Além das tecnologias de software, também foram necessários:</p>
-<ul data-start="2870" data-end="3048">
-<li data-section-id="1945zi9" data-start="2870" data-end="2906">
-Computadores para desenvolvimento;
-</li>
-<li data-section-id="1d82dhc" data-start="2907" data-end="2927">
-Acesso à internet;
-</li>
-<li data-section-id="b6c5vo" data-start="2928" data-end="2954">
-Navegadores para testes;
-</li>
-<li data-section-id="k519dq" data-start="2955" data-end="2989">
-Servidor Web compatível com PHP;
-</li>
-<li data-section-id="wptjow" data-start="2990" data-end="3008">
-Certificado SSL;
-</li>
-<li data-section-id="1e7uw44" data-start="3009" data-end="3048">
-Domínio para publicação da aplicação.
-</li>
-</ul>
-<p data-start="3050" data-end="3288" class="">Essas tecnologias foram escolhidas por serem gratuitas durante o desenvolvimento acadêmico, possuírem ampla documentação e oferecerem boa integração entre si, permitindo a construção de um sistema seguro, organizado e de fácil manutenção.</p>
-<hr data-start="3290" data-end="3293">
-<h2 data-section-id="1b0rkqf" data-start="3295" data-end="3323">Viabilidade de Cronograma</h2>
-<p data-start="3325" data-end="3610">O cronograma foi elaborado considerando todas as fases necessárias para o desenvolvimento do projeto, desde a definição dos requisitos até a apresentação final. A organização em etapas permitiu acompanhar a evolução do sistema e identificar possíveis atrasos durante o desenvolvimento.</p>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Etapa | Tempo Estimado
--- | --
-Levantamento de requisitos | 2 semanas
-Pesquisa de mercado | 2 semanas
-Modelagem do banco de dados | 2 semanas
-Protótipos (Figma) | 3 semanas
-Desenvolvimento Front-end | 6 semanas
-Desenvolvimento Back-end | 6 semanas
-Implementação do Banco de Dados | 2 semanas
-Integração | 2 semanas
-Testes | 3 semanas
-Correções | 2 semanas
-Documentação | Durante todo o projeto
-Implantação | 1 semana
-Apresentação final | Conforme calendário escolar
+Viabilidade Operacional
 
-</div></div>
-<p data-start="4951" data-end="5108" class="">Mesmo considerando esses custos, o projeto apresenta boa viabilidade econômica por utilizar tecnologias de código aberto e exigir baixo investimento inicial.</p><!--EndFragment-->
-</body>
-</html>
+O desenvolvimento do RE-STORE é considerado operacionalmente viável, pois a equipe é formada por alunos do curso Técnico em Desenvolvimento de Sistemas e possui conhecimentos em desenvolvimento web, banco de dados, modelagem de sistemas, testes e documentação. Durante o projeto, os integrantes aplicaram os conhecimentos adquiridos ao longo do curso e trabalharam de forma colaborativa.
+
+Conhecimentos necessários
+
+Programação Web (PHP, HTML, CSS e JavaScript)
+
+Banco de Dados MySQL
+
+Modelagem de Banco de Dados
+
+Engenharia de Software
+
+UX/UI Design
+
+Git e GitHub
+
+Segurança da Informação
+
+Hospedagem de aplicações
+
+Cursos e treinamentos recomendados
+
+Embora a equipe possua conhecimento suficiente para o desenvolvimento do sistema, alguns treinamentos podem contribuir para futuras melhorias:
+
+Git e GitHub Avançado
+
+LGPD aplicada ao desenvolvimento de sistemas
+
+Desenvolvimento Seguro para aplicações Web
+
+UX/UI Design
+
+Inteligência Artificial aplicada ao reconhecimento de imagens
+
+Divisão das atividades
+
+As atividades foram distribuídas conforme as competências dos integrantes:
+
+Levantamento de requisitos
+
+Modelagem do sistema
+
+Desenvolvimento Front-end
+
+Desenvolvimento Back-end
+
+Banco de Dados
+
+Testes e validações
+
+Documentação
+
+Controle de versão utilizando GitHub
+
+Conclusão
+
+A equipe possui capacidade técnica para concluir o projeto, uma vez que domina as tecnologias utilizadas e trabalha de forma colaborativa durante todas as etapas do desenvolvimento.
+
+Viabilidade Técnica
+
+A infraestrutura do RE-STORE foi definida buscando baixo custo, facilidade de manutenção e compatibilidade com aplicações web. Como a plataforma foi desenvolvida para ambiente web, optou-se por tecnologias amplamente utilizadas e com grande suporte da comunidade.
+
+Tecnologias utilizadas
+
+Tecnologia
+
+	
+
+Utilização
+
+
+
+
+PHP
+
+	
+
+Desenvolvimento do Back-end
+
+
+
+
+HTML5
+
+	
+
+Estrutura das páginas
+
+
+
+
+CSS3
+
+	
+
+Estilização e responsividade
+
+
+
+
+JavaScript
+
+	
+
+Interatividade da aplicação
+
+
+
+
+MySQL
+
+	
+
+Banco de Dados
+
+
+
+
+HeidiSQL
+
+	
+
+Gerenciamento do banco
+
+
+
+
+XAMPP
+
+	
+
+Ambiente local de desenvolvimento
+
+
+
+
+Visual Studio Code
+
+	
+
+Editor de código
+
+
+
+
+Git
+
+	
+
+Controle de versões
+
+
+
+
+GitHub
+
+	
+
+Hospedagem do repositório
+
+
+
+
+Hostinger / HostGator
+
+	
+
+Hospedagem da aplicação
+
+Infraestrutura necessária
+
+Computadores para desenvolvimento
+
+Smartphones para testes
+
+Acesso à internet
+
+Servidor Web compatível com PHP
+
+Banco de Dados MySQL
+
+Certificado SSL
+
+Domínio para publicação da aplicação
+
+Justificativa das tecnologias
+
+As tecnologias foram escolhidas por serem gratuitas durante o desenvolvimento acadêmico, possuírem ampla documentação e oferecerem boa integração entre si. O PHP foi selecionado pela facilidade de integração com MySQL e hospedagens compartilhadas. O JavaScript permite uma interface mais dinâmica e melhora a experiência do usuário. O MySQL oferece estabilidade, segurança e desempenho adequado para aplicações com grande volume de informações, enquanto o GitHub possibilita o gerenciamento das versões do projeto e o trabalho colaborativo da equipe.
+
+Viabilidade de Cronograma
+
+O desenvolvimento do RE-STORE foi organizado em etapas sequenciais, permitindo que cada fase fosse concluída antes do início da próxima. Esse planejamento facilita o acompanhamento da evolução do projeto e garante maior organização durante o desenvolvimento.
+
+Etapas do projeto
+
+Etapa
+
+	
+
+Duração
+
+
+
+
+✅ Levantamento de requisitos
+
+	
+
+2 semanas
+
+
+
+
+✅ Pesquisa de mercado
+
+	
+
+2 semanas
+
+
+
+
+✅ Modelagem do banco de dados
+
+	
+
+2 semanas
+
+
+
+
+✅ Desenvolvimento dos protótipos (Figma)
+
+	
+
+3 semanas
+
+
+
+
+✅ Desenvolvimento Front-end
+
+	
+
+6 semanas
+
+
+
+
+✅ Desenvolvimento Back-end
+
+	
+
+6 semanas
+
+
+
+
+✅ Implementação do banco de dados
+
+	
+
+2 semanas
+
+
+
+
+✅ Integração dos módulos
+
+	
+
+2 semanas
+
+
+
+
+✅ Testes e validações
+
+	
+
+3 semanas
+
+
+
+
+✅ Correções e ajustes
+
+	
+
+2 semanas
+
+
+
+
+✅ Documentação
+
+	
+
+Durante todo o projeto
+
+
+
+
+✅ Implantação
+
+	
+
+1 semana
+
+
+
+
+✅ Apresentação final
+
+	
+
+Conforme cronograma escolar
+
+Considerações
+
+O cronograma foi elaborado para que cada etapa dependesse da conclusão da anterior, reduzindo retrabalho e facilitando a identificação de possíveis problemas durante o desenvolvimento. A documentação acompanhou todo o processo, garantindo que as decisões tomadas fossem registradas e facilitando futuras manutenções.
+
+Viabilidade Econômica
+
+O RE-STORE foi desenvolvido utilizando, em sua maior parte, tecnologias gratuitas e de código aberto, tornando o custo de desenvolvimento bastante reduzido. Dessa forma, o projeto demonstra ser economicamente viável tanto para fins acadêmicos quanto para uma futura implantação comercial.
+
+Ferramentas utilizadas gratuitamente
+
+PHP
+
+HTML5
+
+CSS3
+
+JavaScript
+
+MySQL Community
+
+HeidiSQL
+
+XAMPP
+
+Visual Studio Code
+
+Git
+
+GitHub
+
+Estimativa de custos para implantação comercial
+
+Recurso
+
+	
+
+Valor aproximado
+
+
+
+
+🌐 Domínio (.com.br)
+
+	
+
+R$ 40,00/ano
+
+
+
+
+☁️ Hospedagem
+
+	
+
+R$ 25,00/mês
+
+
+
+
+🔒 Certificado SSL
+
+	
+
+Incluso na hospedagem
+
+
+
+
+🤖 API de Inteligência Artificial (opcional)
+
+	
+
+R$ 100,00 a R$ 500,00/mês
+
+
+
+
+📧 E-mail profissional
+
+	
+
+R$ 20,00/mês
+
+
+
+
+📢 Marketing digital
+
+	
+
+R$ 500,00/mês
+
+
+
+
+💾 Backup em nuvem
+
+	
+
+R$ 50,00/mês
+
+Resumo dos custos
+Desenvolvimento
+
+✔️ Sem custos com licenças de software
+
+✔️ Utilização de ferramentas gratuitas
+
+✔️ Desenvolvimento realizado pela própria equipe
+
+Implantação
+
+Domínio da aplicação
+
+Serviço de hospedagem
+
+Marketing para divulgação
+
+APIs adicionais, caso sejam implementadas funcionalidades com Inteligência Artificial
+
+Conclusão
+
+Mesmo considerando uma implantação comercial, o investimento inicial permanece relativamente baixo devido ao uso predominante de tecnologias open source. Isso torna o RE-STORE um projeto financeiramente viável, com potencial para expansão sem exigir altos custos de infraestrutura.
