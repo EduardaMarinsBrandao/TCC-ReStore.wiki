@@ -138,7 +138,9 @@ Domínio para publicação da aplicação.
 </ul>
 <p data-start="3050" data-end="3288">Essas tecnologias foram escolhidas por serem gratuitas durante o desenvolvimento acadêmico, possuírem ampla documentação e oferecerem boa integração entre si, permitindo a construção de um sistema seguro, organizado e de fácil manutenção.</p>
 <hr data-start="3290" data-end="3293">
-<h2 data-section-id="1b0rkqf" data-start="3295" data-end="3323">Viabilidade de Cronograma</h2>
+<html>
+<body>
+<!--StartFragment--><h2 data-section-id="1b0rkqf" data-start="3295" data-end="3323" class="PDq2pG_selectionAnchorContainer">Viabilidade de Cronograma<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></h2>
 <p data-start="3325" data-end="3610">O cronograma foi elaborado considerando todas as fases necessárias para o desenvolvimento do projeto, desde a definição dos requisitos até a apresentação final. A organização em etapas permitiu acompanhar a evolução do sistema e identificar possíveis atrasos durante o desenvolvimento.</p>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
 Etapa | Tempo Estimado
