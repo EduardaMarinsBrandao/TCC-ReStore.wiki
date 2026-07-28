@@ -143,22 +143,32 @@ Domínio para publicação da aplicação.
 <!--StartFragment--><h2 data-section-id="1b0rkqf" data-start="3295" data-end="3323" class="PDq2pG_selectionAnchorContainer">Viabilidade de Cronograma<span aria-hidden="true" class="PDq2pG_selectionAnchor"></span></h2>
 <p data-start="3325" data-end="3610">O cronograma foi elaborado considerando todas as fases necessárias para o desenvolvimento do projeto, desde a definição dos requisitos até a apresentação final. A organização em etapas permitiu acompanhar a evolução do sistema e identificar possíveis atrasos durante o desenvolvimento.</p>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Etapa | Tempo Estimado
--- | --
+
 
 Levantamento de requisitos | 2 semanas
 
 Pesquisa de mercado | 2 semanas
+
 Modelagem do banco de dados | 2 semanas
+
 Protótipos (Figma) | 3 semanas
+
 Desenvolvimento Front-end | 6 semanas
+
 Desenvolvimento Back-end | 6 semanas
+
 Implementação do Banco de Dados | 2 semanas
+
 Integração | 2 semanas
+
 Testes | 3 semanas
+
 Correções | 2 semanas
+
 Documentação | Durante todo o projeto
+
 Implantação | 1 semana
+
 Apresentação final | Conforme calendário escolar
 
 </div></div>
