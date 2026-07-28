@@ -1,62 +1,108 @@
-O levantamento de requisitos do RE-STORE foi realizado por meio de entrevistas e aplicação de questionários ao público-alvo. Essas técnicas permitiram compreender as necessidades dos usuários, identificar dificuldades encontradas em marketplaces existentes e definir funcionalidades que agregassem valor à plataforma. Os resultados obtidos serviram como base para diversas decisões durante o desenvolvimento do sistema.
+# 3. Técnicas de Levantamento de Requisitos
 
-Entrevista
+O levantamento de requisitos do **RE-STORE** foi realizado por meio de entrevistas e questionários aplicados ao público-alvo. Essas técnicas permitiram compreender as necessidades dos usuários, identificar dificuldades encontradas em plataformas semelhantes e definir funcionalidades que agregassem valor ao sistema.
 
-Inicialmente foi elaborado um roteiro contendo perguntas abertas para compreender a experiência dos usuários com plataformas de compra e venda de produtos usados.
+---
 
-Perguntas realizadas:
+## Entrevista
 
-Você já comprou ou vendeu produtos usados pela internet?
-Quais dificuldades encontrou?
-O que considera essencial em um marketplace?
-Você confia em anúncios de produtos usados?
-Quais funcionalidades fariam você utilizar uma nova plataforma?
+Como primeira etapa, foi elaborado um roteiro de entrevista contendo perguntas abertas para compreender a experiência dos usuários com plataformas de compra e venda de produtos usados.
 
-Após a realização das entrevistas com cinco pessoas pertencentes ao público-alvo, observou-se que a maior parte dos entrevistados considera a segurança o principal fator para utilizar uma plataforma desse tipo. Também foram destacadas a importância das avaliações de usuários, comunicação direta entre comprador e vendedor, filtros eficientes e informações detalhadas sobre os produtos.
+### Perguntas realizadas
 
-Esses resultados contribuíram diretamente para a definição das funcionalidades implementadas no RE-STORE.
+- Você já comprou ou vendeu produtos usados pela internet?
+- Quais dificuldades encontrou durante esse processo?
+- O que considera essencial em um marketplace?
+- Você confia em anúncios de produtos usados?
+- Quais funcionalidades fariam você utilizar uma nova plataforma?
 
-Questionário
+### Participantes
 
-Além das entrevistas, foi elaborado um questionário utilizando o Google Forms, aplicado ao público-alvo da plataforma.
+Foram entrevistadas cinco pessoas pertencentes ao público-alvo do projeto.
 
-O questionário abordou temas como:
+### Principais respostas
 
-Faixa etária;
-Escolaridade;
-Experiência com tecnologia;
-Utilização de marketplaces;
-Frequência de compra e venda;
-Dificuldades encontradas;
-Funcionalidades desejadas.
+As respostas obtidas mostraram que a maioria dos entrevistados já utilizou marketplaces para comprar ou vender produtos usados. Entre as principais dificuldades relatadas estão a falta de confiança nos vendedores, poucas informações sobre os produtos e a ausência de mecanismos de segurança durante a negociação.
 
-Ao todo, 134 pessoas responderam ao questionário, permitindo uma análise representativa do perfil dos futuros usuários.
+Os entrevistados também destacaram que uma plataforma ideal deve possuir:
 
-Análise dos Resultados
+- Sistema de avaliações;
+- Chat entre comprador e vendedor;
+- Fotos detalhadas dos produtos;
+- Filtros de pesquisa;
+- Segurança nas negociações.
 
-A análise dos dados mostrou que grande parte dos participantes já utiliza marketplaces para compra e venda de produtos usados, demonstrando que existe um público interessado nesse tipo de serviço. Também foi identificado que os usuários valorizam principalmente a segurança durante as negociações, descrições completas dos produtos, avaliações de vendedores, filtros eficientes e ferramentas que facilitem a comunicação entre as partes.
+### Conclusões
 
-Os principais resultados obtidos foram:
+A entrevista demonstrou que a confiança é um dos principais fatores para que um usuário utilize um marketplace. Essas informações serviram como base para a definição de funcionalidades presentes no RE-STORE, como sistema de avaliações, comunicação entre usuários e filtros avançados.
 
-66,4% dos participantes já utilizam marketplaces para compra e venda de produtos usados;
-o celular é o dispositivo mais utilizado para acessar essas plataformas;
-os usuários demonstraram interesse por funcionalidades como geolocalização, filtros avançados e sistema de avaliações;
-a segurança foi apontada como uma das maiores preocupações durante o processo de compra e venda.
+---
 
-Os gráficos utilizados no TCC apresentam visualmente esses resultados, facilitando a interpretação das informações coletadas e servindo como base para a definição dos requisitos do sistema.
+## Questionário
 
-Leis, Normas e Boas Práticas
+Além das entrevistas, foi elaborado um questionário utilizando o Google Forms para coletar informações de um número maior de participantes.
 
-Durante o desenvolvimento do RE-STORE foram consideradas legislações e boas práticas que garantem maior segurança, confiabilidade e conformidade legal da plataforma.
+### Participantes
 
-As principais referências adotadas foram:
+O questionário foi respondido por **134 pessoas**, permitindo uma análise mais ampla sobre o perfil dos futuros usuários da plataforma.
 
-Lei Geral de Proteção de Dados (LGPD);
-Código de Defesa do Consumidor (CDC);
-Marco Civil da Internet;
-Lei nº 14.260/2021 (Lei de Incentivo à Reciclagem);
-Boas práticas de UX/UI;
-OWASP Top 10 (Segurança em aplicações Web);
-Git Flow para organização do desenvolvimento.
+### Temas abordados
 
-Essas normas influenciaram decisões relacionadas à proteção dos dados dos usuários, segurança da aplicação, transparência nas negociações e qualidade geral da plataforma, contribuindo para um sistema mais confiável e alinhado às boas práticas do desenvolvimento de software.
+- Faixa etária;
+- Escolaridade;
+- Experiência com tecnologia;
+- Utilização de marketplaces;
+- Frequência de compra e venda;
+- Dificuldades encontradas;
+- Funcionalidades desejadas.
+
+---
+
+## Análise dos Resultados
+
+Os dados coletados mostraram que existe um público interessado em plataformas de compra e venda de produtos usados. Também foi possível identificar quais características são consideradas mais importantes pelos usuários.
+
+### Principais resultados
+
+- 66,4% dos participantes já utilizam marketplaces.
+- O celular é o principal dispositivo utilizado para acessar essas plataformas.
+- Os usuários valorizam filtros eficientes e geolocalização.
+- A segurança durante as negociações é uma das maiores preocupações.
+- A maioria realiza compras ou vendas de produtos usados ocasionalmente.
+
+Esses resultados contribuíram diretamente para a definição dos requisitos funcionais e não funcionais do RE-STORE.
+
+---
+
+## Gráficos
+
+Os gráficos utilizados no TCC apresentam visualmente os resultados obtidos durante a pesquisa e auxiliam na interpretação das informações coletadas.
+
+Foram elaborados gráficos referentes aos seguintes temas:
+
+- Faixa etária;
+- Escolaridade;
+- Uso de marketplaces;
+- Frequência de compra e venda;
+- Principais dificuldades encontradas;
+- Funcionalidades desejadas.
+
+Esses dados permitiram compreender melhor o perfil do público-alvo e direcionaram as decisões tomadas durante o desenvolvimento da plataforma.
+
+---
+
+## Leis, Normas e Boas Práticas
+
+Durante o desenvolvimento do RE-STORE foram consideradas legislações e boas práticas relacionadas ao comércio eletrônico e à proteção de dados.
+
+As principais referências utilizadas foram:
+
+- Lei Geral de Proteção de Dados (LGPD);
+- Código de Defesa do Consumidor (CDC);
+- Marco Civil da Internet;
+- Lei nº 14.260/2021 (Lei de Incentivo à Reciclagem);
+- Boas práticas de UX/UI;
+- OWASP Top 10;
+- Git Flow.
+
+A adoção dessas normas contribui para uma plataforma mais segura, transparente e alinhada às boas práticas de desenvolvimento de software.
