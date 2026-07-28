@@ -145,7 +145,9 @@ Domínio para publicação da aplicação.
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
 Etapa | Tempo Estimado
 -- | --
+
 Levantamento de requisitos | 2 semanas
+
 Pesquisa de mercado | 2 semanas
 Modelagem do banco de dados | 2 semanas
 Protótipos (Figma) | 3 semanas
