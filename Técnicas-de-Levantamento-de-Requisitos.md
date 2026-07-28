@@ -81,21 +81,6 @@ Os participantes também apontaram como principais dificuldades:
 
 Esses resultados demonstraram que a segurança e a transparência deveriam ser prioridades durante o desenvolvimento do RE-STORE.
 
-## Gráficos
-
-Os resultados da pesquisa foram apresentados por meio de gráficos, permitindo visualizar o perfil dos participantes e suas necessidades.
-
-Foram elaborados gráficos referentes a:
-
-- Faixa etária;
-- Escolaridade;
-- Experiência com tecnologia;
-- Uso de marketplaces;
-- Dispositivo utilizado;
-- Preferência de localização;
-- Frequência de compra e venda;
-- Funcionalidades desejadas;
-- Principais dificuldades.
 
 ## Leis, Normas e Boas Práticas
 
