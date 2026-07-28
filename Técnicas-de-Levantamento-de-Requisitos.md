@@ -1,5 +1,3 @@
-# 3. Técnicas de Levantamento de Requisitos
-
 O levantamento de requisitos do **RE-STORE** foi realizado por meio de entrevistas e questionários aplicados ao público-alvo. Essas técnicas permitiram compreender as necessidades dos usuários, identificar dificuldades encontradas em plataformas semelhantes e definir funcionalidades que agregassem valor ao sistema.
 
 ---
